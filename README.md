@@ -202,7 +202,20 @@ const styles = StyleSheet.create({
 });
 ```
 
-## 🔒 Security Best Practices
+## 🖼️ Screenshots
+
+### Web
+
+<img src="images/GymSense-Web.png" alt="Web Screenshot" width="500"/>
+
+### Native
+
+<div style="display: flex; gap: 10px; align-items: flex-start;">
+  <img src="images/GymSense-Android.png" alt="Android Screenshot" height="500"/>
+  <img src="images/GymSense-iOS.png" alt="iOS Screenshot" height="500"/>
+</div>
+
+## 🔐 Security Best Practices
 
 - Always call `/api/token` from your backend server, not client-side code.
 - The returned `auth_token` is safe to expose to clients (short-lived).
