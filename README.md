@@ -220,5 +220,5 @@ GymSense respects user privacy and does not upload or store any video or image d
 ## 🌐 Resources
 
 🌍 Product Page: https://xlabs.id/gymsense  
-📦 React Native SDK: gymsense-rn on npm  
+📦 React Native SDK: https://www.npmjs.com/package/gymsense-rn  
 💬 Support: support@xlabs.id
